@@ -213,9 +213,9 @@ export default function AdminPanel() {
             <div className="flex items-center gap-2">
               <span className="px-2.5 py-1 rounded bg-amber-500/20 text-amber-300 text-xs font-bold border border-amber-500/30 flex items-center gap-1">
                 <UserCheck className="w-3.5 h-3.5" />
-                Administradora: {adminUser}
+                Sesión de Administración
               </span>
-              <span className="text-xs text-slate-400">Bodegón de los Trajes v2.6</span>
+              <span className="text-xs text-slate-400">Bodegón de los Trajes v2.7</span>
             </div>
             <h2 className="text-2xl sm:text-3xl font-black text-white font-heading mt-1">
               Panel de Administración Personalizable
