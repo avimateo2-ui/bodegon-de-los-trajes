@@ -216,9 +216,10 @@ export default function Navbar({ activeTab, setActiveTab, onOpenProductModal, se
                   ? 'bg-amber-600 text-white shadow-md'
                   : 'text-slate-300 hover:text-white hover:bg-white/10'
               }`}
+              title="Acceso Restringido a Administrador"
             >
-              <ShieldCheck className="w-3.5 h-3.5" />
-              Panel Admin
+              <ShieldCheck className="w-3.5 h-3.5 text-amber-400" />
+              <span>Panel Admin</span>
             </button>
           </nav>
 
